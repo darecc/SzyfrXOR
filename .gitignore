@@ -1,0 +1,24 @@
+# ==============================================
+# Visual Studio 2022 – C Project .gitignore
+# ==============================================
+x64/
+.vs/
+# Pliki binarne i biblioteki
+*.exe
+*.dll
+*.lib
+*.pdb
+*.vsidx
+*.ipch
+
+# Pliki obiektowe i tymczasowe
+*.obj
+*.o
+*.idb
+*.ipdb
+*.iobj
+*.ilk
+
+# Logi i pliki tymczasowe
+*.log
+*.tmp
